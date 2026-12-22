@@ -1,7 +1,7 @@
 # Vocal Biomarkers for Respiratory Disease Detection using Machine Learning
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FACCESS.2024.3487773-green.svg)](https://doi.org/10.1109/ACCESS.2024.3487773)
 
 A comprehensive machine learning pipeline for early and cost-effective diagnosis of COVID-19 and other respiratory diseases through voice analysis, combining acoustic and biomechanical features.
@@ -400,7 +400,7 @@ If you use this code in your research, please cite:
 
 ## 📜 License
 
-This project is licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License** (CC BY-NC-ND 4.0).
+This project is licensed under the [MIT License](LICENSE).
 
 ## 👥 Authors
 
